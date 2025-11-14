@@ -1,0 +1,14 @@
+<template>
+    <lightning-card icon-name="custom:custom11" variant="base">
+        <div slot="title">
+            Trigger Metadata Component
+        </div>
+        <div>
+            <template if:true={triggerName}>
+                <template for:each={triggerName} for:item="name">
+                    <p key={name}>{name}</p>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>
